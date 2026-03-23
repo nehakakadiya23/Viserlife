@@ -1,0 +1,437 @@
+@media screen and (max-width: 991.98px) {
+	.mob_main_menu {
+		display: block;
+		position: absolute;
+		top: 30%;
+		right: 60px;
+		background-color: #fff;
+		min-width: 250px;
+		border-radius: 5px;
+		padding: 24px 20px;
+		overflow-x: scroll;
+		z-index: 2;
+	}
+
+	nav::after {
+		content: "";
+		position: absolute;
+		top: 73px;
+		/* visibility: hidden;
+		opacity: 0; */
+		right: 67px;
+		border-top: 10px solid transparent;
+		border-left: 10px solid transparent;
+		border-right: 10px solid transparent;
+		border-bottom: 10px solid #fff;
+	}
+
+	.mob_sub_menu {
+		padding-left: 20px;
+	}
+
+	.mob_main_menu li a {
+		color: #0e1400;
+		font-weight: 400;
+		text-decoration: none;
+		display: block;
+		padding: 8px;
+		font-weight: 500;
+		padding-left: 30px;
+	}
+
+	.mob_main_menu li::before {
+		position: absolute;
+		border-bottom: 1px solid #eee;
+		content: '';
+		width: 100%;
+		left: 0px;
+	}
+
+	.toggle_icon {
+		font-size: 20px;
+		color: #fff;
+		background-color: #86c305;
+		padding: 6px 12px;
+		margin: 30px 0;
+		border-radius: 3px;
+	}
+
+	.get-quote {
+		display: none;
+	}
+
+	.close {
+		transform: translateX(-100%);
+	}
+
+	/* slider section */
+	.item .text-box {
+		text-align: center;
+		position: absolute;
+		left: 120px;
+		top: 20%;
+		z-index: 1;
+	}
+
+	.item .text-box h1 {
+		font-size: 55px;
+	}
+
+	/* wel-bg section */
+	.wel_bg .sec_head {
+		text-align: center;
+	}
+
+	.wel_bg .welcome-card {
+		text-align: center;
+		justify-items: center;
+	}
+
+	.content h5 {
+		font-size: 21px;
+	}
+
+	.img-lion img {
+		display: none;
+	}
+
+	.wel_bg .sec_title {
+		font-size: 45px;
+	}
+
+	.wel_bg {
+		padding: 80px 0;
+	}
+
+	.wel_bg .sec_para {
+		width: 100%;
+		margin-right: auto !important;
+		margin-left: auto !important;
+	}
+
+	/* ---info section---- */
+
+	.info_sec {
+		padding: 80px 0;
+	}
+	/* gallery section */
+	.gal_bg {
+		padding-top: 80px;
+		padding-bottom: 40px;
+	}
+	.gal_bg .gal_bg .sec_title{
+		font-size: 45px;
+	}
+
+	/* faq section */
+	.faq_bg {
+		padding-top: 40px;
+		padding-bottom: 80px;
+	}
+
+	.faq_bg .text-box {
+		text-align: center;
+	}
+
+	.faq_bg .sec_img {
+		display: none;
+	}
+
+	.faq_bg .sec_para {
+		max-width: 50ch;
+		margin-right: auto !important;
+		margin-left: auto !important;
+	}
+
+	.faq_bg .sec_title {
+		font-size: 45px;
+	}
+
+	/* Membership section */
+	.member_bg {
+		padding: 80px 0;
+	}
+
+	.member_bg .sec_title {
+		font-size: 45px;
+	}
+	/* testi section */
+
+	.testi_bg {
+		padding: 80px 0;
+	}
+
+	.testi_bg .sec_title {
+		font-size: 45px;
+	}
+	/* event section */
+
+	.event_bg {
+		padding: 80px 0;
+	}
+
+	.event_bg .sec_title {
+		font-size: 45px;
+	}
+	.event-card .card-img img{
+		width: 313px;
+	}
+	/* aurtho section */
+
+	.aurtho_bg {
+		padding: 80px 0;
+	}
+
+	.aurtho_bg .sec_title {
+		font-size: 45px;
+	}
+
+	.aurtho_bg .expert-card {
+		margin-top: 24px;
+	}
+
+	.aurtho_bg .sec_head {
+		padding-bottom: 20px;
+	}
+	/* ex section */
+	.ex_bg {
+		padding-top: 80px;
+		padding-bottom: 40px;
+	}
+
+	.ex_bg .text-box {
+		text-align: center;
+	}
+
+	.ex_bg .sec_title {
+		font-size: 45px;
+	}
+
+	.ex_bg .text-box ul {
+		text-align: start;
+	}
+	.ex_bg .sec_para {
+		max-width: 50ch;
+		margin-right: auto !important;
+		margin-left: auto !important;
+	}
+
+	.ex_bg .text-box ul li p {
+		line-height: 1.75;
+	}
+
+	/* blog section */
+	.blog_bg {
+		padding: 40px;
+	}
+
+	.blog_bg .sec_title {
+		font-size: 45px;
+	}
+
+	.blog_bg .sec_head {
+		padding-bottom: 20px;
+	}
+
+	.blog-post {
+		margin-top: 24px;
+	}
+	/* client section */
+	.client-bg {
+		padding-top: 40px;
+		padding-bottom: 80px;
+	}
+
+	/* footer section */
+	.foot_bg {
+		padding-top: 130px;
+	}
+
+	.foot_bg .section {
+		padding: 80px 0;
+	}
+
+}
+
+
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+
+	/* wel-bg section */
+	.wel_bg .sec_head {
+		text-align: center;
+	}
+
+	.wel_bg .welcome-card {
+		text-align: center;
+		justify-items: center;
+	}
+
+	.content h5 {
+		font-size: 21px;
+	}
+
+	.img-lion img {
+		display: none;
+	}
+
+	.wel_bg .sec_title {
+		font-size: 39px;
+	}
+
+	.wel_bg {
+		padding: 50px 0;
+	}
+
+	/* ---info section---- */
+	.info_sec .head-box {
+		margin-top: 48px;
+	}
+
+	.info_sec {
+		padding: 50px 0;
+	}
+
+	/* gallery section */
+	.gal_bg {
+		padding-top: 60px;
+		padding-bottom: 30px;
+	}
+	.gal_bg .gal_bg .sec_title{
+		font-size: 39px;
+	}
+
+	/* faq section */
+	.faq_bg {
+		padding-top: 30px;
+		padding-bottom: 60px;
+	}
+
+	.faq_bg .text-box {
+		text-align: center;
+	}
+
+	.faq_bg .sec_img {
+		display: none;
+	}
+
+	.faq_bg .sec_para {
+		max-width: 50ch;
+		margin-right: auto !important;
+		margin-left: auto !important;
+	}
+
+	.faq_bg .sec_title {
+		font-size: 39px;
+	}
+
+	/* fact section */
+	.fact_bg {
+		padding: 60px 0;
+	}
+
+	.fact_bg .single-fun span {
+		font-size: 46px;
+	}
+
+	/* Membership section */
+	.member_bg {
+		padding: 60px 0;
+	}
+
+	.member_bg .sec_title {
+		font-size: 39px;
+	}
+
+	/* testi section */
+
+	.testi_bg {
+		padding: 60px 0;
+	}
+
+	.testi_bg .sec_title {
+		font-size: 39px;
+	}
+
+	/* event section */
+
+	.event_bg {
+		padding: 60px 0;
+	}
+
+	.event_bg .sec_title {
+		font-size: 39px;
+	}
+
+	/* aurtho section */
+
+	.aurtho_bg {
+		padding: 60px 0;
+	}
+
+	.aurtho_bg .sec_title {
+		font-size: 39px;
+	}
+
+	.aurtho_bg .expert-card {
+		margin-top: 24px;
+	}
+
+	.aurtho_bg .sec_head {
+		padding-bottom: 20px;
+	}
+
+	/* ex section */
+	.ex_bg {
+		padding-top: 60px;
+		padding-bottom: 30px;
+	}
+
+	.ex_bg .text-box {
+		text-align: center;
+	}
+
+	.ex_bg .sec_title {
+		font-size: 39px;
+	}
+
+	.ex_bg .text-box ul {
+		text-align: start;
+	}
+
+	.ex_bg .text-box ul li p {
+		line-height: 1.75;
+	}
+
+	/* blog section */
+	.blog_bg {
+		padding: 30px;
+	}
+
+	.blog_bg .sec_title {
+		font-size: 39px;
+	}
+
+	.blog_bg .sec_head {
+		padding-bottom: 20px;
+	}
+
+	.blog-post {
+		margin-top: 24px;
+	}
+
+	/* client section */
+	.client-bg {
+		padding-top: 30px;
+		padding-bottom: 60px;
+	}
+
+	/* footer section */
+	.foot_bg {
+		padding: 0;
+	}
+
+	.foot_bg .section {
+		padding: 60px 0;
+	}
+}
